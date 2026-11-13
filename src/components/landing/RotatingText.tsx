@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const titles = ["Full Stack Developer", "Backend Engineer", "Problem Solver"];
+const titles = ["Full Stack Developer", "Backend Engineer"];
 
 const TYPING_SPEED = 60;
 const DELETING_SPEED = 30;
