@@ -47,9 +47,9 @@ export default function Hero() {
               <div className="p-[3px] sm:p-1 rounded-full bg-[#0d0d0d]">
                 <div
                   className="
-                    w-[72px]  h-[72px]
-                    sm:w-[84px]  sm:h-[84px]
-                    md:w-[100px]  md:h-[100px]
+                    w-[82px]  h-[82px]
+                    sm:w-[94px]  sm:h-[94px]
+                    md:w-[120px]  md:h-[120px]
                     rounded-full overflow-hidden bg-[#1a1a1a]
                     ring-1 ring-white/12
                     transition-all duration-300
@@ -57,11 +57,11 @@ export default function Hero() {
                   "
                 >
                   <Image
-                    src="/avatar.png"
+                    src="/me.jpg"
                     alt="Profile picture of Prakash Jangid"
                     width={96}
                     height={96}
-                    className="w-full h-full object-cover object-center grayscale"
+                    className="w-full h-full object-cover object-top grayscale-25"
                     priority
                   />
                 </div>
