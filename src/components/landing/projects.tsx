@@ -15,13 +15,13 @@ interface Project {
 
 const projects: Project[] = [
   {
-    title: "Anvesh",
+    title: "Recallry",
     description:
-      "ANVESH is an AI-powered knowledge assistant with advanced RAG, enabling users to chat with their workspace sources and get context-aware answers.",
+      "Recallry is an AI-powered knowledge assistant with advanced RAG, enabling users to chat with their workspace sources and get context-aware answers.",
     tags: ["RAG", "OpenAI", "Pinecone", "Typescript"],
-    image: "/images/anvesh-ss.png",
-    href: "https://anvesh.prakashjangid.in",
-    repo: "https://github.com/devwithprakash/anvesh",
+    image: "/images/recallry-ss.png",
+    href: "https://recallry.prakashjangid.in",
+    repo: "https://github.com/devwithprakash/recallry",
   },
   {
     title: "Kanso",
