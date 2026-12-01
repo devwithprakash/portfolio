@@ -29,11 +29,11 @@ export default function Hero() {
           <div className="shrink-0">
             <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden bg-neutral-100 dark:bg-neutral-900 ring-1 ring-neutral-200 dark:ring-neutral-800">
               <Image
-                src="/me.jpg"
+                src="/me.jpeg"
                 alt="Prakash Jangid"
                 width={112}
                 height={112}
-                className="w-full h-full object-cover object-top"
+                className="w-full h-full object-cover object-center"
                 priority
               />
             </div>

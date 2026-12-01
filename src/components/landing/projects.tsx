@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { FaGithub } from "react-icons/fa";
 
@@ -53,17 +52,9 @@ export default function Projects() {
       aria-label="Projects section"
     >
       <div className="max-w-2xl mx-auto px-6">
-        <div className="flex items-baseline justify-between mb-3">
-          <h2 className="text-lg sm:text-xl font-bold font-heading tracking-tight text-neutral-950 dark:text-neutral-50">
-            Projects
-          </h2>
-          <Link
-            href="/projects"
-            className="text-xs font-medium text-neutral-500 dark:text-neutral-400 hover:text-neutral-950 dark:hover:text-neutral-100 transition-colors"
-          >
-            View all →
-          </Link>
-        </div>
+        <h2 className="text-lg sm:text-xl font-bold font-heading tracking-tight text-neutral-950 dark:text-neutral-50 mb-3">
+          Projects
+        </h2>
 
         <div className="divide-y divide-neutral-200/70 dark:divide-neutral-800/70">
           {projects.map((project) => (
