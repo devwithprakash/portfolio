@@ -5,8 +5,19 @@
 
 @custom-variant dark (&:is(.dark *));
 
-.github-calendar-wrap svg {
-  overflow: hidden;
+.github-calendar-wrap .react-activity-calendar {
+  width: 100% !important;
+  max-width: 100% !important;
+}
+.github-calendar-wrap .react-activity-calendar__scroll-container {
+  overflow: visible !important;
+  width: 100%;
+}
+.github-calendar-wrap .react-activity-calendar__calendar {
+  width: 100% !important;
+  height: auto !important;
+  display: block;
+  overflow: visible;
 }
 
 @layer utilities {
@@ -157,19 +168,15 @@
 
 :root:not(.dark) body,
 :root:not(.dark) main {
-  background-color: #f5f4f0 !important;
+  background-color: #ffffff !important;
 }
 :root:not(.dark) section,
 :root:not(.dark) footer {
-  background-color: #f5f4f0 !important;
+  background-color: #ffffff !important;
 }
 /* border-[#0d0d0d] — used on avatar ring dot to match page bg */
 :root:not(.dark) .border-\[\#0d0d0d\] {
   border-color: #f5f4f0 !important;
-}
-
-:root:not(.dark) nav {
-  background-color: #f5f4f0 !important;
 }
 
 /* ---- Text colors ---- */
@@ -567,22 +574,12 @@
 /* =============================================
    GITHUB CALENDAR WRAPPER
    ============================================= */
-.github-calendar-wrap {
-  background-color: #111;
-  border-color: rgba(255, 255, 255, 0.08);
-  border-style: solid;
-  border-width: 1px;
-}
 .github-calendar-wrap *::-webkit-scrollbar {
   display: none !important;
 }
 .github-calendar-wrap * {
   -ms-overflow-style: none !important;
   scrollbar-width: none !important;
-}
-:root:not(.dark) .github-calendar-wrap {
-  background-color: #eeede9 !important;
-  border-color: rgba(0, 0, 0, 0.08) !important;
 }
 
 /* =============================================

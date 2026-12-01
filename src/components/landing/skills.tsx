@@ -1,54 +1,65 @@
 const skillGroups = [
   {
-    category: "LANGUAGES",
+    label: "Languages",
     skills: ["TypeScript", "JavaScript", "SQL"],
   },
   {
-    category: "FRONTEND",
-    skills: ["React", "Next.js", "shadcn/ui", "Tailwind CSS"],
+    label: "Frontend",
+    skills: ["React", "Next.js", "Tailwind CSS", "shadcn/ui"],
   },
   {
-    category: "BACKEND",
-    skills: ["Node.js", "Express.js"],
+    label: "Backend & APIs",
+    skills: [
+      "Node.js",
+      "Express.js",
+      "tRPC",
+      "REST APIs",
+      "WebSockets",
+    ],
   },
   {
-    category: "DATABASE",
-    skills: ["PostgreSQL", "MongoDB", "Prisma", "Drizzle", "Mongoose"],
+    label: "Databases",
+    skills: [
+      "PostgreSQL",
+      "MongoDB",
+      "Prisma",
+      "Drizzle",
+      "Mongoose",
+      "Pinecone",
+    ],
   },
   {
-    category: "TOOLS",
-    skills: ["Docker", "Git", "Github", "Postman"],
+    label: "AI",
+    skills: ["RAG", "OpenAI"],
+  },
+  {
+    label: "Tools",
+    skills: ["Docker", "Git", "GitHub", "Postman", "Vercel"],
   },
 ];
 
 export default function Skills() {
   return (
-    <section
-      id="skills"
-      className="bg-[#0d0d0d] w-full"
-      aria-label="Skills section"
-    >
-      <div className="max-w-4xl mx-auto px-5 py-8 border-b border-white/5">
-        <h2 className="text-xl sm:text-2xl font-bold font-mono text-white mb-6">
+    <section id="skills" className="w-full py-6" aria-label="Skills section">
+      <div className="max-w-2xl mx-auto px-6">
+        <h2 className="text-lg sm:text-xl font-bold font-heading tracking-tight text-neutral-950 dark:text-neutral-50 mb-4">
           Skills
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-6">
+        <div className="space-y-3">
           {skillGroups.map((group) => (
-            <div key={group.category}>
-              <div className="flex items-center gap-2 mb-3">
-                <span className="w-1.5 h-1.5 rounded-full bg-white/40 flex-shrink-0" />
-                <span className="text-[0.7rem] font-mono font-semibold tracking-widest text-white/40 uppercase">
-                  {group.category}
-                </span>
-              </div>
-
-              <div className="flex flex-wrap gap-2">
+            <div
+              key={group.label}
+              className="flex flex-col sm:flex-row sm:items-baseline gap-1.5 sm:gap-4"
+            >
+              <span className="text-xs font-medium text-neutral-500 dark:text-neutral-400 sm:w-28 shrink-0">
+                {group.label}
+              </span>
+              <div className="flex flex-wrap gap-1.5">
                 {group.skills.map((skill) => (
                   <span
                     key={skill}
-                    className="px-3 py-1.5 text-sm font-mono text-white/75 bg-transparent border border-white/12 rounded-md
-                               hover:border-white/30 hover:text-white transition-all duration-200 cursor-default select-none"
+                    className="px-2.5 py-0.5 text-xs font-medium rounded-md bg-neutral-900 text-neutral-50 dark:bg-neutral-100 dark:text-neutral-900 select-none"
                   >
                     {skill}
                   </span>

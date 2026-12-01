@@ -51,7 +51,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} ${logoFont.variable} ${inter.variable} ${jetbrainsMono.variable} h-full antialiased`}
       suppressHydrationWarning
     >
-      <body className="min-h-full flex flex-col bg-[#0d0d0d]">
+      <body className="min-h-full flex flex-col bg-white dark:bg-[#0a0a0a] text-neutral-950 dark:text-neutral-50 transition-colors">
         <Providers>{children}</Providers>
       </body>
     </html>
