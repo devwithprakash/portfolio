@@ -12,8 +12,8 @@ const darkTheme = {
 };
 
 const lightTheme = {
-  light: ["#f0f0f0", "#d4d4d4", "#a3a3a3", "#525252", "#171717"],
-  dark: ["#f0f0f0", "#d4d4d4", "#a3a3a3", "#525252", "#171717"],
+  light: ["#efefef", "#b4b4b4", "#737373", "#404040", "#171717"],
+  dark: ["#efefef", "#b4b4b4", "#737373", "#404040", "#171717"],
 };
 
 const emptySubscribe = () => () => {};
@@ -39,10 +39,10 @@ export default function GithubContributions() {
           Proof of curiosity
         </h2>
         <p className="text-xs sm:text-sm text-neutral-500 dark:text-neutral-400 mt-0.5 mb-4">
-          A little look at what I've been building, fixing and exploring
+          A little look at what I&apos;ve been building, fixing and exploring
         </p>
 
-        <div className="github-calendar-wrap w-full no-scrollbar min-h-[130px] text-neutral-600 dark:text-neutral-400">
+        <div className="github-calendar-wrap w-full no-scrollbar min-h-[130px] text-neutral-700 dark:text-neutral-300">
           {mounted && (
             <GitHubCalendar
               username={GITHUB_USERNAME}

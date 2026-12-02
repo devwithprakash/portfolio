@@ -27,13 +27,13 @@ export default function Hero() {
           </div>
 
           <div className="shrink-0">
-            <div className="w-24 h-24 sm:w-28 sm:h-28 rounded-full overflow-hidden bg-neutral-100 dark:bg-neutral-900 ring-1 ring-neutral-200 dark:ring-neutral-800">
+            <div className="w-24 h-24 sm:w-34 sm:h-34 rounded-full overflow-hidden bg-neutral-100 dark:bg-neutral-900 ring-1 ring-neutral-200 dark:ring-neutral-800">
               <Image
                 src="/me.jpeg"
                 alt="Prakash Jangid"
                 width={112}
                 height={112}
-                className="w-full h-full object-cover object-center"
+                className="w-full h-full object-cover object-top"
                 priority
               />
             </div>
@@ -52,7 +52,7 @@ export default function Hero() {
               href="https://recallry.prakashjangid.in"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-neutral-900 dark:text-neutral-100 underline underline-offset-4 decoration-neutral-400 dark:decoration-neutral-600 hover:decoration-neutral-900 dark:hover:decoration-neutral-100 transition-colors"
+              className="font-semibold text-neutral-950 dark:text-white underline underline-offset-4 decoration-neutral-900 dark:decoration-neutral-200 decoration-[1.5px] hover:opacity-75 transition-opacity"
             >
               Recallry
             </a>
