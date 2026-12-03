@@ -29,7 +29,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const logoFont = Caveat({
+const logoFont = Caveat({
   subsets: ["latin"],
   weight: ["600", "700"],
   variable: "--font-logo",
