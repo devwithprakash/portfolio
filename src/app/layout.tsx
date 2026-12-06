@@ -36,12 +36,25 @@ const logoFont = Caveat({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.prakashjangid.in"),
+
   verification: {
     google: "8pEOD20ro-b_tPryztY8owbMuUIR_-A8wKk2Bq1u7WM",
   },
+
   title: "Prakash Jangid — Full Stack Web Developer",
+
   description:
     "Portfolio of Prakash Jangid, a Backend Engineer from Rajasthan, India. Building scalable web applications with clean architecture.",
+
+  alternates: {
+    canonical: "/",
+  },
+
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
